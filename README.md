@@ -1,4 +1,4 @@
-# S3 Bucket Size Report
+# Total Bucket Size Calculator
 
 Calculates the total size of all (or a subset of) AWS S3 buckets and prints a grand total in GB.
 
