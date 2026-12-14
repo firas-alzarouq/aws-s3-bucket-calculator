@@ -13,7 +13,7 @@ else
     s3-bucket-size
 fi
 
-sed -i 's/^[ \t]*//' bucket-size-1by1.txt > bucket-size-1by1-no-spaces.txt
+sed -i 's/^[ \t]*//' bucket-size-1by1.txt
 
 awk '{
   v=$1+0
@@ -22,6 +22,4 @@ awk '{
   else if (u=="M") v/=1024
   else if (u=="T") v*=1024
   s+=v
-} END {printf "%.2f GB\n", s}' bucket-size-1by1-no-spaces.txt  
-
-
+} END {printf "%.2f GB\n", s}' bucket-size-1by1.txt
